@@ -68,4 +68,4 @@ file in your game folder, it will redirect game traffic (and disable in-game cen
 
 ## Newer versions
 [Download 2.1.54 client](https://bhrpg-prod.oss-accelerate.aliyuncs.com/client/beta/20240412115254_dlNGzfMHUtyJ8y9B/StarRail_2.1.54.zip)
- and [proxy](https://github.com/savaivan/SucroseProxy/releases/download/one/SucroseProxy-win-x64.exe), run proxy before starting game (allow firewall and accept titanum web proxy)
+ and [proxy](https://github.com/savaivan/SucroseProxy/releases/download/one/SucroseProxy-win-x64.exe), remove mhypbase.dll from game's folder and run proxy before starting game (allow firewall and accept titanum web proxy)
