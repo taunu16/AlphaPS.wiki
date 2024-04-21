@@ -2,7 +2,7 @@
 /command_name [required argument] [...repeated argument] \<optional argument:default value\> (option1 | option2 | option3)
 
 # Where to input
-Message user named "AlphaServer" (in friends)
+Message user named "AlphaServer" (in friends) <br/>
 It is important to not make mistakes (like inputting non number values or not providing all required arguments) or server might crash
 
 # List of commands
