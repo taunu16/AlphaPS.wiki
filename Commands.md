@@ -1,5 +1,5 @@
 # Format
-/command_name [required argument] \<optional argument:default value\> (option1 | option2 | option3)
+/command_name [required argument] [...repeated argument] \<optional argument:default value\> (option1 | option2 | option3)
 
 # List of commands
 
@@ -43,3 +43,38 @@
 
     Imports data from freesr-data.json (see [freesr tools](https://freesr-tools.pages.dev/))
     Put freesr-data.json in `%appdata%\hkrpg-gameserver\`
+
+## /giveall
+    **/giveall \<count:1\>**
+
+    Gives almost all items
+
+## /lineup
+    **/lineup [...character id]**
+
+    Edits lineup (can put above 4 characters and multiple of the same character)
+
+## /scene
+    **/scene [entry id] <teleport id>**
+
+    Teleports to specific scene
+
+## /tpx
+    **/tpx [value]**
+
+    Sets player's x axis
+
+## /tpy
+    **/tpx [value]**
+
+    Sets player's y axis
+
+## /tpz
+    **/tpz [value]**
+
+    Sets player's z axis
+
+## /pos
+    **/pos**
+
+    Gets current player's position and entry id
