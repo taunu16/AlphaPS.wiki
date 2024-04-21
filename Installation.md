@@ -31,7 +31,7 @@ cargo xtask run
 cargo xtask watch
 ```
 
-# From Pre-built Binaries
+## From Pre-built Binaries
 
 Navigate to the [Releases](https://github.com/taunu16/AlphaPS/releases)
 page and download the latest release for your platform.
