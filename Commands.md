@@ -1,6 +1,9 @@
 # Format
 /command_name [required argument] [...repeated argument] \<optional argument:default value\> (option1 | option2 | option3)
 
+# Where to input
+Message user named "AlphaServer" (in friends)
+
 # List of commands
 
 ## /give
