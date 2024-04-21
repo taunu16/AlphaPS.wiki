@@ -45,7 +45,7 @@ Message user named "AlphaServer" (in friends) <br/>
 ## /importtools
     **/importtools**
 
-    Imports data from freesr-data.json (see [freesr tools](https://freesr-tools.pages.dev/))
+    Imports data from freesr-data.json (see [freesr tools](https://freesr-tools.pages.dev/))<br/>
     Put freesr-data.json in `%appdata%\hkrpg-gameserver\`
 
 ## /giveall
