@@ -3,7 +3,7 @@
 
 # Where to input
 Message user named "AlphaServer" (in friends) <br/>
-It is important to not make mistakes (like inputting non number values or not providing all required arguments) or server might crash
+**It is important to not make mistakes (like inputting non number values or not providing all required arguments) or server might crash**
 
 # List of commands
 
