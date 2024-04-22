@@ -13,8 +13,8 @@
 #### Manually
 
 ```sh
-git clone https://git.xeondev.com/reversedrooms/RobinSR.git
-cd RobinSR
+git clone https://github.com/taunu16/AlphaPS.git
+cd AlphaPS
 cargo build
 ```
 Built binaries can be found in `target/debug/`
