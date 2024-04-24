@@ -82,3 +82,8 @@ Message user named "AlphaServer" (in friends) <br/>
     **/pos**
 
     Gets current player's position and entry id
+
+## /resetestate
+    **/resetestate**
+
+    Resets all entity states. Scene reload is required
