@@ -1,4 +1,6 @@
 # Getting server
+***
+
 
 ## From Source (recommended)
 
@@ -6,7 +8,7 @@
 
 **Nightly Rust is required!**
 
-- [Nightly Rust](https://www.rust-lang.org/tools/install)
+- [Rust](https://www.rust-lang.org/tools/install)
 
 ### Building
 
@@ -60,12 +62,12 @@ When prompted, allow firewall access
 
 # Connecting
 
-## Version 2.1.51
+## Version 2.2.51
 
-[Get 2.2 beta client](https://bhrpg-prod.oss-accelerate.aliyuncs.com/client/beta/20240322124944_scfGE0xJXlWtoJ1r/StarRail_2.1.51.zip),
+[Get 2.3 beta client](https://autopatchos.starrails.com/client/Beta/20240501125700_dUBAjS7YiX9nF7mJ/StarRail_2.2.51.zip),
 replace [mhypbase.dll](https://github.com/taunu16/AlphaPS/raw/main/mhypbase.dll)
 file in your game folder, it will redirect game traffic (and disable in-game censorship)
 
-## Newer versions
-[Download 2.1.54 client](https://bhrpg-prod.oss-accelerate.aliyuncs.com/client/beta/20240412115254_dlNGzfMHUtyJ8y9B/StarRail_2.1.54.zip)
- and [proxy](https://github.com/savaivan/SucroseProxy/releases/download/one/SucroseProxy-win-x64.exe), remove mhypbase.dll from game's folder and run proxy before starting game (allow firewall and accept titanum web proxy)
+## ~~Newer versions~~
+~~[Download 2.1.54 client](https://bhrpg-prod.oss-accelerate.aliyuncs.com/client/beta/20240412115254_dlNGzfMHUtyJ8y9B/StarRail_2.1.54.zip)
+ and [proxy](https://github.com/savaivan/SucroseProxy/releases/download/one/SucroseProxy-win-x64.exe), remove mhypbase.dll from game's folder and run proxy before starting game (allow firewall and accept titanum web proxy)~~
